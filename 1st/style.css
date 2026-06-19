@@ -1,0 +1,115 @@
+
+:root {
+    --bg-gradient:  radial-gradient(circle at 15% 10%, #8a145f80 0%, transparent 35%),
+  radial-gradient(circle at 85% 85%, #8a145f70 0%, transparent 30%),
+  radial-gradient(circle at 50% 100%, #3420ff40 0%, transparent 35%),
+  linear-gradient(135deg, #160824 0%, #080314 50%, #160824 100%);
+    --card-bg: rgba(255, 255, 255, 0.2);
+    --accent: #ad64cc;
+
+}
+
+body, html {
+    background:  var(--bg-gradient); 
+    color: #ffffff;
+    max-width: 100%;
+    min-height: 100vh;
+    font-family: outfit;
+
+
+}
+
+h1{
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+a{text-decoration: none;
+    color: white;
+    font-size: .8rem;
+}
+
+.container {
+   width: 60%;
+   margin: auto;
+    padding-top: 4%;
+}
+
+header { 
+    display: flex;
+    justify-content: space-between;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: ;
+    gap: 30px;
+  
+
+}
+
+.art-card {
+    
+    place-items: center;
+    background-color: var(--card-bg);
+    border-radius: 20px;
+    height: 250px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+   
+}
+.image-wrapper {
+    height: 60%;
+    width: 90%;
+    border-radius: 20px;
+    border: 2px solid;
+    overflow: hidden;
+    
+}
+.card-info{
+    margin: 5px;
+    height: 30%;
+    width: 100%;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.title-row {
+    width: 100%;
+    display: flex;
+    font-size: .8rem;
+    font-weight: 700;    
+    justify-content: space-between;
+    color: var(--text-secondary);
+
+}
+.likes span {
+    font-size: .55rem;
+}
+.likes i{
+    font-size: .85rem;
+     font-weight: 100;    
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+button {
+
+    background-color: rgba(255, 255, 255, 0);
+    border-style: none;
+    border-radius: 15px;
+    border: 3px solid var(--accent);
+    color: white;
+    padding: 6px 40px;
+}
